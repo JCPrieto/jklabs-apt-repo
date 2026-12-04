@@ -5,35 +5,35 @@ Origin: JKLabs
 Label: JKLabs APT
 Suite: stable
 Codename: stable
-Date: Wed, 02 Dec 2026 12:48:56 UTC
+Date: Fri, 04 Dec 2026 07:03:53 UTC
 Architectures: amd64
 Components: main
 Description: JKLabs Debian Repository
 MD5Sum:
- b776230f03cf5fbc6b38b7a13e7cd529 3298 main/binary-amd64/Packages
- 54aa44db03a650840a5f6a56b29df7ed 1249 main/binary-amd64/Packages.gz
+ c225747ca9111eb32430d066defc00d2 3298 main/binary-amd64/Packages
+ c0631d160feee9fec60fb7b600cccad6 1253 main/binary-amd64/Packages.gz
  dbd4c5a463e5385c458a28ffcd30a1ca 123 main/binary-amd64/Release
 SHA1:
- 01e9be556a1101df706cd5b9a0ab631fe3a8c531 3298 main/binary-amd64/Packages
- 66db0f6c688e82bcc0a212fc84de4232997fe67f 1249 main/binary-amd64/Packages.gz
+ 3b2edb26591589c86e5d16fe3418b56e2c637813 3298 main/binary-amd64/Packages
+ 26b6fb2d61aa8d21c5daa262a45352dab233d333 1253 main/binary-amd64/Packages.gz
  9aa67f66c0799a63398ac0d4025a21f570f7a480 123 main/binary-amd64/Release
 SHA256:
- ccab0f8912351c762a97e68b4304754869a1c79a7fbb1ecef37c900b53072ac8 3298 main/binary-amd64/Packages
- ccacc505b5f27eb7c3067c43623adfc06b5989e266c6e63af220dd18fdbd7a60 1249 main/binary-amd64/Packages.gz
+ 13f672c4d00aeea47df97e924f61afe37e6342eab6be386476da1f13945fb703 3298 main/binary-amd64/Packages
+ ae4171a3bbb92bf999f135f76b04dfcbc353982150a4002bacdb488186460776 1253 main/binary-amd64/Packages.gz
  be3425e3a3d495d2622a68848e23efc17f8353b1c4c16b498573f3bc22b13aa7 123 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEESqiWnxG7hvYkA4jiobWvwGO40xkFAmsQE7gACgkQobWvwGO4
-0xnvMxAAhNv+Qzbv7jT080l4nYpJV7r4xgyR5mPiLlOGlFXGAd0hDB24UjBIqSzw
-HWrTnYFA1cOco+bAEdy3qqQxZU8nesWYlJzQgR7Ta/gcEvxUrEDMIyvp+c4xmI9j
-eCLf1dk4ofgiNCNFwD6BaEQL7+rhWKfM33uTR3GQZpnJZZ2HCl2WyxfOGi4zcsV1
-gByQB52JD6zzqFW1Cy6ByEdURWdV5ZmvuYrJT0z3HcAOLJCnt4tcGtKR6vDPIijk
-A7Ih+NGuvYFdSlq9joYQSciBhuvKIJGsHQ9YfKeY8L3q2fjghBMfMORh+Opaq5vo
-lDiiUMEhWgkaAqNIrz0izT7gf/2G4Z7FJkwTBTvzoA18fH/pVJ/cgG9qREYJ1ude
-23ngdiEiNWaiglAf4ZblwyVKQidMQTLfHWqlZyEA6vi5X/dhHOf+sKhJ4osGwiiO
-d00FQgUZLWH5SNTgMpBc5FXixlsEAtsVej+Yu0kD+vSzVXemaambcgvsXTaRZZHx
-yRsiZ17RrXjKBm4zIzN9ad7yOqOiXM5nFa6EZRocI1G2XEZoyuvfwJ2vctkF1soT
-gsQAbA7AAWIAVZyegIVKAs8f6lj/ns9OVSLW8VdIQA2kC6/p3ETh4vXF9syhZwxW
-qbG8xyP+AF28z10WeWnSnf+063N5A7NARlMPXH1GTc12AGwebqo=
-=HtnQ
+iQIzBAEBCgAdFiEESqiWnxG7hvYkA4jiobWvwGO40xkFAmsSZdkACgkQobWvwGO4
+0xkaJQ//QWPwPjC9kDmy1DRrTHvkXFb5aoA5S+08gaQxOTAZoMgLqJZseVloWFEt
+0RjXrYzS/kKqPTZfZXgwvjQPVjnhxJQ5waAd7eC7glp3tau1A0GZg7Z3w0ZB8znc
+S2FChBf/5V9s/Blmm+nahH1Q3aGS+rXOKjlCiLCCUxtLZBT50Ux5MYdm7gto89Ac
+vv3lUMPBT0tKSeOXks0sOi9yzTXeghopLqFWlVSDiEH6Hg6lBgSl/e4+Yx/I2bVh
+xpGc4yFvtu4vmCYR5e2/WiaF6TlcY+Z8Lq8IVusMYt93XlOfiDaMcfUh40hgHQ66
+AohKl2H7Sz4HmMHkB7jz8krHzNUBnfgEPShvaRXyQyHElbjUr+uuFuyRdJDQwHpc
+cQ0ggw9JDry90O+lWzpOrFGuXJ6rfYdU+LE6cqnCHQ8o3qKThLWdoU3pnPTw1T7b
+Cgb3ojdMVG7fP+EWr2bOqThMEeNNvL24cHn+INKBxOAIrAoSHHcTfwy7Gp1OVelp
+WYmts2aUSFlJO5jY9/QONCzq+iChVyd4WSMS2OroaGGXgMX6ao++2On+Kl4KX+iH
+eFgA1nJJ8WuJSHwesRWYu8zS5MaW+mWPAm9hrDXttkscKkXIkDuF29hcCAb2RhBS
+iTimgKeSYgwEGkCgoCleKKfhB8tuW/aNF3dH2rCihUm7M7WI87Y=
+=zpZq
 -----END PGP SIGNATURE-----
