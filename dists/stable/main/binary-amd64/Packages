@@ -49,23 +49,23 @@ Installed-Size: 172495
 Homepage: https://github.com/JCPrieto/BeyondSQLExecutor
 
 Package: loteriadenavidad
-Version: 3.0.5
+Version: 3.0.6
 Maintainer: JKLabs <JuanC.Prieto.Silos@gmail.com>
 Architecture: amd64
 Provides: loteriadenavidad
 Priority: optional
 Section: Game
-Filename: pool/main/l/loteriadenavidad/loteriadenavidad_3.0.5_amd64.deb
-Size: 55931576
-SHA256: fd68a15335bd0cd96778a6712fe96198d24b1fc59d67560e355bc5cd7b7a77fc
-SHA1: 0f7927ce7bbe29638a43271bdc859e4b40d01b81
-MD5sum: 378455dd3a16547e52c063bff922aef9
+Filename: pool/main/l/loteriadenavidad/loteriadenavidad_3.0.6_amd64.deb
+Size: 55928572
+SHA256: a9e8816fb27b47448a07ede59d679ce4b8f2a9f01816b17d1aa776df6c7df5e1
+SHA1: cc23c240c629c5851a751d7881bf9eb76f41e83b
+MD5sum: 4f9efaa0f23b4e34a54d72d4052c246b
 Description: Aplicación para la comprobación de los numeros premiados de la lotería
                                             de Navidad y de El Niño
 Depends: libasound2, libbsd0, libc6, libmd0, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils , libasound2 | libasound2t64, libbrotli1, libbsd0, libbz2-1.0, libc6, libfreetype6, libgcc-s1,
             libgif7, libglib2.0-0 | libglib2.0-0t64, libgraphite2-3, libharfbuzz0b, libjpeg-turbo8, liblcms2-2, libmd0,
             libpcre2-8-0, libpcsclite1, libpng16-16 | libpng16-16t64, libstdc++6, libx11-6, libxau6, libxcb1, libxdmcp6,
             libxext6, libxi6, libxrender1, libxtst6, xdg-utils, zlib1g
-Installed-Size: 158450
+Installed-Size: 158448
 Homepage: https://github.com/JCPrieto/LoteriasJava
 
