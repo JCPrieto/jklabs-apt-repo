@@ -25,7 +25,7 @@ Listado de aplicaciones instalables verificado en `dists/stable/main/binary-amd6
 <!-- PACKAGES-LIST:START -->
 - `ads-generator` (`1.2.0`)
 - `beyonddeploy` (`1.1.2`)
-- `beyondsqlexecutor` (`1.6.8`)
+- `beyondsqlexecutor` (`1.6.9`)
 - `loteriadenavidad` (`3.0.6`)
 <!-- PACKAGES-LIST:END -->
 
