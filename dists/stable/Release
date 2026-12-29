@@ -2,19 +2,19 @@ Origin: JKLabs
 Label: JKLabs APT
 Suite: stable
 Codename: stable
-Date: Fri, 18 Dec 2026 10:33:18 UTC
+Date: Tue, 29 Dec 2026 12:06:04 UTC
 Architectures: amd64
 Components: main
 Description: JKLabs Debian Repository
 MD5Sum:
- eaef4cec2623c02c0071f13fe5d521d1 3298 main/binary-amd64/Packages
- b333e68c68aca21bce72d408be36677b 1249 main/binary-amd64/Packages.gz
+ f5957988a433661b2118d5f521706b4e 3300 main/binary-amd64/Packages
+ ca1edcae415fb3653566ee4277964e3a 1250 main/binary-amd64/Packages.gz
  dbd4c5a463e5385c458a28ffcd30a1ca 123 main/binary-amd64/Release
 SHA1:
- 24f3c1fee4eef793a8f8a2558b8ff80e933bddb8 3298 main/binary-amd64/Packages
- f0cc41f2dd0e4951a063cba403b3a34cb85123f3 1249 main/binary-amd64/Packages.gz
+ d021ea3a4ddcc0dc28e51d671c22d152d34bf97a 3300 main/binary-amd64/Packages
+ 6d90d8f1e6c506b0651b22eb225885bbb33ab240 1250 main/binary-amd64/Packages.gz
  9aa67f66c0799a63398ac0d4025a21f570f7a480 123 main/binary-amd64/Release
 SHA256:
- ca90b8a9a5ad20e2b5c0c56bfb2e94927164238f467ee8336e4dd25ee3c19377 3298 main/binary-amd64/Packages
- 3bfb2fa2e8ea30415eb549b07e5353a0b49d178e732b67c1d7d5962e781b608f 1249 main/binary-amd64/Packages.gz
+ 81e63a618185b338245750ebd6361abeddf7b81052b1c4150df71498a50e0c2a 3300 main/binary-amd64/Packages
+ d1afadbf12ea8baa26b2a7860d88e016ffc52727bb3c368fcf37d5da1099513b 1250 main/binary-amd64/Packages.gz
  be3425e3a3d495d2622a68848e23efc17f8353b1c4c16b498573f3bc22b13aa7 123 main/binary-amd64/Release

@@ -32,20 +32,20 @@ Installed-Size: 190954
 Homepage: https://github.com/JCPrieto/BeyondDeploy
 
 Package: beyondsqlexecutor
-Version: 1.6.9
+Version: 1.6.10
 Maintainer: Juan Carlos Prieto Silos <JuanC.Prieto.Silos@gmail.com>
 Architecture: amd64
 Provides: beyondsqlexecutor
 Priority: optional
 Section: Development
-Filename: pool/main/b/beyondsqlexecutor/beyondsqlexecutor_1.6.9_amd64.deb
-Size: 68438388
-SHA256: 1935368b461c05ad4d5835716e95730acf013dfe373d5c90da1d2ed999b4fda4
-SHA1: be3dcc71cff6384e3fae26d2ea16b35356948c3a
-MD5sum: 910bea36a2645b3251d1f0f9d5c45e4a
+Filename: pool/main/b/beyondsqlexecutor/beyondsqlexecutor_1.6.10_amd64.deb
+Size: 69598804
+SHA256: 4e80283820c5e9f8ce61609683fde7020ab9e1944a43a50b6dcc0b761458c9af
+SHA1: 204aa1547f3ce1c7718251b3c07a87ba88a3771f
+MD5sum: e14333b68e9d57f40c3486805f455935
 Description: Lanzador de sentencias SQL de manera masiva contra varias bases de datos: MySQL, MariaDB o PostgreSQL
 Depends: libasound2, libbsd0, libc6, libmd0, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils 
-Installed-Size: 172532
+Installed-Size: 173903
 Homepage: https://github.com/JCPrieto/BeyondSQLExecutor
 
 Package: loteriadenavidad
